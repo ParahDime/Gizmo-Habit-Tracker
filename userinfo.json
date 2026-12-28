@@ -1,0 +1,11 @@
+{
+  "User": "Anon",
+
+  "font:": "helvetica",
+  "FontSize": 20,
+  "FontWeight": "bold",
+  "font_colour": "#ffffff",
+  "background_colour": "#000000",
+
+  "styles": ["normal", "future", "snazzy"]
+}

@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "year": 2027,
+  "revision_date": "28-12-2026",
+  "penaltyPerLine": 20,
+  "squares": [
+    { "id": "Cooking", "title": "Master 5 meals I can cook", "type": "count", "target": 5 },
+    { "id": "Place", "title": "Get my own place", "type": "once" },
+    { "id": "Network", "title": "Networking event as a bullshit businessan", "type": "once" },
+    { "id": "Musical", "title": "Learn to play 3 songs", "type": "count", "target": 3 },
+    { "id": "StandUp", "title": "Do stand up comedy", "type": "once" },
+    { "id": "Lockpicking", "title": "Learn to pick a padlock", "type": "once" },
+    { "id": "Reading", "title": "Read 10 books", "type": "count", "target": 10 },
+    { "id": "Self Discovery", "title": "Discover what i want to do", "type": "once" },
+    { "id": "Travelling", "title": "Have a solo weekend away", "type": "once" },
+    { "id": "French", "title": "Read and speak French at B1", "type": "count", "target": 3 },
+    { "id": "Dancing", "title": "Master 15 dance moves", "type": "count", "target": 15 },
+    { "id": "Magician", "title": "Learn 5 card tricks", "type": "count", "target": 5 },
+    { "id": "Running", "title": "Jog a half marathon", "type": "once" },
+    { "id": "Cocktails", "title": "Master 3 cocktails", "type": "count", "target": 3 },
+    { "id": "ProfOak", "title": "Professor oak's challenge in Pokemon Heartgold", "type": "once" },
+    { "id": "IT", "title": "Gain 2 qualifications in IT", "type": "count", "target": 2 },
+    {
+      "id": "ProArt",
+      "title": "Complete 4 art peices in different styles",
+      "type": "checklist",
+      "target": 4
+    },
+    { "id": "Pokedraw", "title": "Draw all original Pokémon", "type": "checklist", "target": 151 },
+    {
+      "id": "Rucking",
+      "title": "Do a half marathon with a 10kg backpack",
+      "type": "checklist",
+      "target": 1
+    },
+    { "id": "UselessQual", "title": "Gain a useless qualification", "type": "once" },
+    { "id": "Writing", "title": "Write and publish an unhinged story", "type": "once" },
+    { "id": "Pushups", "title": "100 push ups a day", "type": "streak", "target": 100 },
+    { "id": "Tattoos", "title": "Get 2 tattoos", "type": "checklist", "target": 2 },
+    { "id": "Posts", "title": "Post 3x a week", "type": "weekly", "perWeek": 3, "target": 50 },
+    {
+      "id": "Punctual",
+      "title": "Get to everything 5 mins early for a month",
+      "type": "streak",
+      "target": 30
+    }
+  ]
+}
